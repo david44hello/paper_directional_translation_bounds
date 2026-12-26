@@ -1,3 +1,5 @@
+Folded into Every Drum of Finite Perimeter Obeys Pólya's (1954) Conjecture at High Enough Pitch, and Planar Ones at Every Pitch Once Stretched Enough, https://doi.org/10.5281/zenodo.25655098
+
 # Enough Stretching in Any Direction Makes Every Flat Drum of Finite Perimeter Obey Pólya's (1954) Conjecture
 
 **Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
